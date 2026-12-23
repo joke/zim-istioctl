@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-istioctl/compare/v1.1.2...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([19a1a1d](https://github.com/joke/zim-istioctl/commit/19a1a1da44cc5a5ea24c7e3831e79a2de3975737))
+
+
+### Bug Fixes
+
+* regenerate cached files reliably ([81272c6](https://github.com/joke/zim-istioctl/commit/81272c61ee9baa9938cd51452d266acdc18dacaf))
+* skip dotfiles in the zsh hooks ([8c8d591](https://github.com/joke/zim-istioctl/commit/8c8d5916b7dbe6a79dceacddabfdfac4f4721f7f))
+
 ## [1.1.2](https://github.com/joke/zim-istioctl/compare/v1.1.1...v1.1.2) (2023-03-12)
 
 
